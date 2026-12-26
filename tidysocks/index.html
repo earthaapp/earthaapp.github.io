@@ -8,13 +8,12 @@ img{width:160px;border-radius:36px}a{display:block;width:240px;padding:14px;bord
 <body>
 <img src="icon.png" alt="Tidy Socks"><h1>Tidy Socks</h1>
 <p id="soon">Coming soon</p>
-<a id="ios" hidden href="https://apps.apple.com/app/id6850326886">App Store</a>
-<a id="android" hidden href="https://play.google.com/store/apps/details?id=com.eartha.lintandfound">Google Play</a>
+<a id="ios" href="https://apps.apple.com/app/id6850326886">App Store</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.eartha.lintandfound">Google Play</a>
 <script>
-// Mağazada yayına girince true yap.
+// Düğmeler hep görünür (Yavuz). Mağazada yayına girince true yap: telefon doğrudan mağazaya gider.
 const LIVE={ios:false,android:false}
 const ua=navigator.userAgent,me=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(ua)?'android':null
-for(const k in LIVE)if(LIVE[k])document.getElementById(k).hidden=false
 if(LIVE.ios||LIVE.android)document.getElementById('soon').hidden=true
 if(me&&LIVE[me])location.replace(document.getElementById(me).href)
 </script>
