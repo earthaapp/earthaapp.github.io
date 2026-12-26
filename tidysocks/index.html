@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tidy Socks: Sock Sort Puzzle</title>
+<meta property="og:title" content="Tidy Socks: Sock Sort Puzzle">
+<meta property="og:description" content="Sort the socks. Can you solve today's puzzle?">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:18px system-ui,sans-serif;background:linear-gradient(#7a54d6,#f290d6);color:#fff;text-align:center;padding:24px;box-sizing:border-box}
+img{width:160px;border-radius:36px}a{display:block;width:240px;padding:14px;border-radius:30px;background:#ff8a2b;color:#fff;font-weight:700;text-decoration:none}</style></head>
+<body>
+<img src="icon.png" alt="Tidy Socks"><h1>Tidy Socks</h1>
+<p id="soon">Coming soon</p>
+<a id="ios" hidden href="https://apps.apple.com/app/id6850326886">App Store</a>
+<a id="android" hidden href="https://play.google.com/store/apps/details?id=com.eartha.lintandfound">Google Play</a>
+<script>
+// Mağazada yayına girince true yap.
+const LIVE={ios:false,android:false}
+const ua=navigator.userAgent,me=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(ua)?'android':null
+for(const k in LIVE)if(LIVE[k])document.getElementById(k).hidden=false
+if(LIVE.ios||LIVE.android)document.getElementById('soon').hidden=true
+if(me&&LIVE[me])location.replace(document.getElementById(me).href)
+</script>
+</body></html>
